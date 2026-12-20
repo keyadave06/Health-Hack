@@ -1,0 +1,13 @@
+train: D:\Codes\Health Hack\merged_images\train
+val: D:\Codes\Health Hack\merged_images\valid
+test: D:\Codes\Health Hack\merged_images\test
+
+nc: 20
+names: ['0','Auto', 'Bus', 'Car', 'Dog', 'Footpath', 'Obstacle', 'Pedestrian', 'Traffic Lights', 'Tree', 'Vehicle', 'Vendor', 'Vendor cart', 'barrier', 'crosswalk', 'motorcycle', 'pole', 'pothole', 'signboard', 'stairs']
+
+roboflow:
+  workspace: vendor
+  project: footpath-guide-2
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/vendor/footpath-guide-2/dataset/6
